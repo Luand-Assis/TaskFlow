@@ -427,3 +427,7 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+/src/TaskFlow.Api/appsettings.Development.json
+
+# Rider
+.idea/
