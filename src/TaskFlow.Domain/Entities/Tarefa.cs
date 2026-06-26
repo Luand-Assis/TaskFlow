@@ -6,7 +6,7 @@ namespace TaskFlow.Domain.Entities;
 public class Tarefa
 {
     public Guid Id { get; private set; }
-    public string Titulo { get; private set; }
+    public string Titulo { get; private set; } = null!;
     public string? Descricao { get; private set; }
     public EStatusTarefa Status { get; private set; }
     public DateTime DataCriacao { get; private set; }
@@ -14,7 +14,7 @@ public class Tarefa
     
     private Tarefa() { }
 
-    public static Tarefa Criar(string titulo, string descricao)
+    public static Tarefa Criar(string titulo, string? descricao)
     {
         if (string.IsNullOrWhiteSpace(titulo))
             throw new DomainException("Titulo e obrigatorio");
